@@ -45,8 +45,10 @@ export default function BusMap({ routes = [], buses = [], focus = null, highligh
   return (
     <MapContainer center={UNTELS} zoom={12} className={className} zoomControl={false} attributionControl>
       <TileLayer
-        url="https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png"
-        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/">CARTO</a>'
+        url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
+        maxZoom={19}
+        className="ubt-tiles"
+        attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
       />
       <FitTo routes={visible} focus={focus} />
       {onMapClick && <ClickHandler onClick={onMapClick} />}

@@ -19,6 +19,8 @@ body { @apply bg-slate-50 text-slate-900 antialiased; -webkit-tap-highlight-colo
 }
 
 .leaflet-container { font-family: inherit; background: #e8ecf3; }
+/* Mapa base más sobrio para que resalten las rutas */
+.ubt-tiles { filter: saturate(.45) brightness(1.04) contrast(.95); }
 .bus-marker { display:flex; align-items:center; justify-content:center; }
 .bus-pin { width: 40px; height: 40px; border-radius: 14px; display:flex; align-items:center; justify-content:center;
   color:#fff; font-weight:800; font-size:15px; border:3px solid #fff; box-shadow:0 6px 16px rgba(18,15,61,.35); position:relative; }
