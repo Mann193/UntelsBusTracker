@@ -202,7 +202,7 @@ begin
 end $$;
 
 select pg_temp.seed_ticket('INC', 1, 'EST-02', 'Al abrir la app la Ruta A no cargaba en el mapa.', 'medio', 'media',
-  'demo.estudiante@untels.edu.pe', 'demo.cambios@untels.edu.pe', interval '22 days', 'cerrado', 80, 4, null, 'APP-MOVIL-EST', 'app', 'N2',
+  'demo.estudiante@untels.edu.pe', 'demo.cambios@untels.edu.pe', interval '40 days', 'cerrado', 80, 4, null, 'APP-MOVIL-EST', 'app', 'N2',
   'Se corrigió la caché de rutas de la app y se publicó la versión 1.0.1.');
 select pg_temp.seed_ticket('INC', 2, 'CON-01', 'La Unidad A dejó de enviar su posición a la altura del Puente Benavides.', 'medio', 'alta',
   'demo.conductor.a@untels.edu.pe', 'demo.problemas@untels.edu.pe', interval '20 days', 'cerrado', 18, 5, 'KB-002', 'GPS-BUS-01', 'app', 'N2',
